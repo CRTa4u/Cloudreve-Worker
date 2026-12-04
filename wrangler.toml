@@ -52,7 +52,7 @@ fallthrough = true
 
 [[r2_buckets]]
 binding = "R2"
-bucket_name = "cloudreve-worker"
+bucket_name = "cloudreve-v4"
 
 # ---------------------------------------------------------------------------
 # 可选的 R2 公共访问域名，用于生成不带签名的直链
